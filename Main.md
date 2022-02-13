@@ -18,8 +18,16 @@ With that script executed you will be able to use the command `krnlutils` to ope
 
 </details>
 <details>
+<summary>How to update</summary>
+To update run the next script `sudo rm /etc/krnlutils.py && rm $HOME/Installer.sh && sudo rm /bin/krnlutils`
+
+Then execute the download script again
+</details>
+<details>
 <summary>How to run</summary>
-You need to execute it using python its recommended seeing the official python page [python.org](https://python.org/) to use it
+See how to download
+
+Too you need python3 to run this
 </details>
 
 # Support
