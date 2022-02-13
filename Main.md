@@ -14,10 +14,12 @@ To download execute the next script
 
 `cd $HOME && wget https://raw.githubusercontent.com/SimpIyDeveIoper/KrnlUtils/main/Installer.sh > /dev/null && sudo sh Installer.sh && sudo chmod +x /bin/krnlutils`
 
+With that script executed you will be able to use the command `krnlutils` to open krnl utils
+
 </details>
 <details>
 <summary>How to run</summary>
-You need to execute it using python its recommended seeing the [official python page](https://python.org/) to use it
+You need to execute it using python its recommended seeing the official python page [python.org](https://python.org/) to use it
 </details>
 
 # Support
