@@ -12,7 +12,7 @@ I created KRNL Utils to put some stuff that may be usefull for some people in KR
 
 To download execute the next script
 
-`cd $HOME && wget https://raw.githubusercontent.com/SimpIyDeveIoper/KrnlUtils/main/Installer.sh > /dev/null && sudo sh Installer.sh`
+`cd $HOME && wget https://raw.githubusercontent.com/SimpIyDeveIoper/KrnlUtils/main/Installer.sh > /dev/null && sudo sh Installer.sh && sudo chmod +x /bin/krnlutils`
 
 </details>
 <details>
