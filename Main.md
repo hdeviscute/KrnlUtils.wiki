@@ -10,16 +10,14 @@ I created KRNL Utils to put some stuff that may be usefull for some people in KR
 <details>
 <summary>How to download</summary>
 
-To download you need to click Code and then click Download ZIP then extract the ZIP
+To download execute the next script
 
-OR
+`cd $HOME && wget https://raw.githubusercontent.com/SimpIyDeveIoper/KrnlUtils/main/Installer.sh > /dev/null && sudo sh Installer.sh`
 
-Download it from the releases page
 </details>
 <details>
 <summary>How to run</summary>
-You need to execute it using python its recommended seeing the [official python page](https://python.org/) to install it
-
+You need to execute it using python its recommended seeing the [official python page](https://python.org/) to use it
 </details>
 
 # Support
