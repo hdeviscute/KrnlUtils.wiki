@@ -37,3 +37,12 @@ Too you need python3 to run this
 <summary>Click Here</summary>
 To get support is recommended to make an issue in the issues page or go to the official krnl server and go to the channel get-krnl-help
 </details>
+
+# Changelogs
+Renamed it to KRNL Utils and made a better script
+
+Deleted the oxygen u and fluxus stuff i may add them if roblox makes more updates like the one in 02/11/2022
+
+Soon im going to probably make a better console and make the gui too im going to add windows utilities like lightweight-krnl-download and a lot more
+
+If i can maybe i will make an MacOS version too
