@@ -18,9 +18,8 @@ Download it from the releases page
 </details>
 <details>
 <summary>How to run</summary>
-Linux users or MacOS Users will probably need to execute it using python its recommended seeing the [official python page](https://python.org/)
+You need to execute it using python its recommended seeing the [official python page](https://python.org/) to install it
 
-Windows users will only need to download the .exe file from the releases page and run it
 </details>
 
 # Support
