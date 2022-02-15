@@ -20,7 +20,10 @@ With that script executed you will be able to use the command `krnlutils` to ope
 <details>
 <summary>How to uninstall</summary>
 # How to uninstall
-Run `rm $HOME/Installer.sh && sudo rm /bin/krnlutils`
+
+Run 
+
+`rm $HOME/Installer.sh && sudo rm /bin/krnlutils`
 </details>
 <details>
 
