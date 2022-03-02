@@ -10,11 +10,14 @@ I created KRNL Utils to put some stuff that may be usefull for some people in KR
 <details>
 <summary>Click Here</summary>
 `How to fix KRNL not starting`
+
 To fix this you need to install dotnet472 and vcrun2019 with winetricks
+
 
 vcrun2019 can be easily installed by using the arguments "install vcrun"
 
 dotnet472 can be easily installed by using the arguments "install dotnet"
+
 
 to install both use "install dependencies"
 
