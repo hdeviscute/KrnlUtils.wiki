@@ -9,6 +9,7 @@ I created KRNL Utils to put some stuff that may be usefull for some people in KR
 # Troubleshooting
 <details>
 <summary>Click Here</summary>
+
 `How to fix KRNL not starting`
 
 To fix this you need to install dotnet472 and vcrun2019 with winetricks
